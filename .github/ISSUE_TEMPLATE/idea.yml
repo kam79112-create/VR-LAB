@@ -1,0 +1,19 @@
+name: Suggest an idea · Идея · Vorschlag
+description: Tell us what would make VR testing easier. EN / RU / DE.
+body:
+- type: markdown
+  attributes:
+    value: "Public issue. No personal data, keys or raw logs.  \nОбращение публичное. Не прикладывай личные данные, ключи\
+      \ или логи.  \nÖffentlich. Bitte keine persönlichen Daten, Schlüssel oder Rohprotokolle."
+- type: textarea
+  id: goal
+  attributes:
+    label: What do you want to do? / Какая задача? / Was möchtest du tun?
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: What would help? / Что бы помогло? / Was würde helfen?
+  validations:
+    required: true
